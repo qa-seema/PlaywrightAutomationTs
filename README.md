@@ -16,3 +16,12 @@ Step 3:
 - open the correct event detail page
 - compare items in the list without brittle timing.
 
+Step 4: 
+- Locators and selectors -CSS & Xpath
+- Input handeling
+- Dynamic data handling
+- Locator chaining and filtering
+- Multiple transactions and cross page validation
+- API testing and network monitoring
+
+
