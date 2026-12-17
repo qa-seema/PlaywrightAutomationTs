@@ -24,4 +24,9 @@ Step 4:
 - Multiple transactions and cross page validation
 - API testing and network monitoring
 
-
+Step 5: 
+- automate browser interactions
+- API Mocking and Route Interception 
+- Test Data Management and Validation
+- End-to-End Testing and Assertions
+-  Dynamic UI Testing and Synchronization – Verifying filters, ticket quantity updates, and price calculations 
